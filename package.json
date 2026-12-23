@@ -40,7 +40,7 @@
   "activationEvents": [],
   "scripts": {
     "test": "node test.js",
-    "package": "npx -y @vscode/vsce package"
+    "package": "vsce package"
   },
   "contributes": {
     "commands": [
@@ -112,5 +112,8 @@
   },
   "vsce": {
     "dependencies": false
+  },
+  "devDependencies": {
+    "@vscode/vsce": "^4.1.1"
   }
 }
